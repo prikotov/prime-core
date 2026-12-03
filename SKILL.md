@@ -4,7 +4,7 @@ description: "Сайт агентства ПРАЙМ (1prime.ru): поиск м�
 license: MIT
 version: 0.1.0
 updated: 2026-12-03 19:30 UTC
-hash: bd6a1f918854ab072d9dab9fbdc09b044078f0cc556fdbbbf4673a95577f05d8
+hash: 9072ec40112d2cdd5a7483d46810afacb93665694edfb259a1395bf83a80410a
 ---
 
 # PRIME Core

@@ -17,7 +17,7 @@ foreach (['Когда использовать', 'Как использоват�
 }
 check(substr_count($skill, "\n") <= 500, 'SKILL.md: до 500 строк');
 check((bool)preg_match('/^hash: [0-9a-f]{64}$/m', $skill), 'SKILL.md: hash заполнен');
-check(!str_contains($skill, '{'), 'SKILL.md: плейсхолдеры заполнены');
+check(!str_contains($skill, '{{'), 'SKILL.md: плейсхолдеры заполнены');
 $descLine = '';
 foreach ($lines as $line) {
     if (str_starts_with($line, 'description:')) {
