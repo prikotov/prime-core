@@ -1,10 +1,11 @@
 ---
 name: prime-core
 description: "Сайт агентства ПРАЙМ (1prime.ru): поиск материалов через services/search/getmore за период дат — заголовок, дата, ссылка; чтение статьи. Применяй, когда нужны макроэкономические и рыночные новости, обзоры и сводки по теме за даты; для прямых корпоративных новостей — interfax-core, ленты — news-rss-core."
+package: https://github.com/prikotov/prime-core
 license: MIT
-version: 0.1.0
-updated: 2026-12-03 19:30 UTC
-hash: 9072ec40112d2cdd5a7483d46810afacb93665694edfb259a1395bf83a80410a
+version: 0.1.1
+updated: 2026-12-06 01:45 UTC
+hash: 08e071caad4c55bd8a736519696813ed0dc8e7d820cab294ac83a247ef48dee3
 ---
 
 # PRIME Core
